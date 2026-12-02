@@ -1,0 +1,141 @@
+is_global = true
+build_property.TargetFramework = net9.0
+build_property.TargetFramework = net9.0
+build_property.TargetPlatformMinVersion = 
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = ClinicaOdonto
+build_property.RootNamespace = ClinicaOdonto
+build_property.ProjectDir = C:\Users\Aluno.senai\Documents\simuladoSAEP\ClinicaOdonto\ClinicaOdonto\ClinicaOdonto\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 9.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\Aluno.senai\Documents\simuladoSAEP\ClinicaOdonto\ClinicaOdonto\ClinicaOdonto
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 9.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/Aluno.senai/Documents/simuladoSAEP/ClinicaOdonto/ClinicaOdonto/ClinicaOdonto/Views/AgendaConsulta/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWdlbmRhQ29uc3VsdGFcQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Aluno.senai/Documents/simuladoSAEP/ClinicaOdonto/ClinicaOdonto/ClinicaOdonto/Views/AgendaConsulta/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWdlbmRhQ29uc3VsdGFcRGVsZXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Aluno.senai/Documents/simuladoSAEP/ClinicaOdonto/ClinicaOdonto/ClinicaOdonto/Views/AgendaConsulta/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWdlbmRhQ29uc3VsdGFcRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Aluno.senai/Documents/simuladoSAEP/ClinicaOdonto/ClinicaOdonto/ClinicaOdonto/Views/AgendaConsulta/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWdlbmRhQ29uc3VsdGFcRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Aluno.senai/Documents/simuladoSAEP/ClinicaOdonto/ClinicaOdonto/ClinicaOdonto/Views/AgendaConsulta/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWdlbmRhQ29uc3VsdGFcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Aluno.senai/Documents/simuladoSAEP/ClinicaOdonto/ClinicaOdonto/ClinicaOdonto/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Aluno.senai/Documents/simuladoSAEP/ClinicaOdonto/ClinicaOdonto/ClinicaOdonto/Views/Home/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Aluno.senai/Documents/simuladoSAEP/ClinicaOdonto/ClinicaOdonto/ClinicaOdonto/Views/Login/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTG9naW5cSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Aluno.senai/Documents/simuladoSAEP/ClinicaOdonto/ClinicaOdonto/ClinicaOdonto/Views/Paciente/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGFjaWVudGVcQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Aluno.senai/Documents/simuladoSAEP/ClinicaOdonto/ClinicaOdonto/ClinicaOdonto/Views/Paciente/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGFjaWVudGVcRGVsZXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Aluno.senai/Documents/simuladoSAEP/ClinicaOdonto/ClinicaOdonto/ClinicaOdonto/Views/Paciente/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGFjaWVudGVcRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Aluno.senai/Documents/simuladoSAEP/ClinicaOdonto/ClinicaOdonto/ClinicaOdonto/Views/Paciente/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGFjaWVudGVcRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Aluno.senai/Documents/simuladoSAEP/ClinicaOdonto/ClinicaOdonto/ClinicaOdonto/Views/Paciente/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGFjaWVudGVcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Aluno.senai/Documents/simuladoSAEP/ClinicaOdonto/ClinicaOdonto/ClinicaOdonto/Views/ProcedimetoOdonto/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvY2VkaW1ldG9PZG9udG9cQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Aluno.senai/Documents/simuladoSAEP/ClinicaOdonto/ClinicaOdonto/ClinicaOdonto/Views/ProcedimetoOdonto/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvY2VkaW1ldG9PZG9udG9cRGVsZXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Aluno.senai/Documents/simuladoSAEP/ClinicaOdonto/ClinicaOdonto/ClinicaOdonto/Views/ProcedimetoOdonto/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvY2VkaW1ldG9PZG9udG9cRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Aluno.senai/Documents/simuladoSAEP/ClinicaOdonto/ClinicaOdonto/ClinicaOdonto/Views/ProcedimetoOdonto/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvY2VkaW1ldG9PZG9udG9cRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Aluno.senai/Documents/simuladoSAEP/ClinicaOdonto/ClinicaOdonto/ClinicaOdonto/Views/ProcedimetoOdonto/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvY2VkaW1ldG9PZG9udG9cSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Aluno.senai/Documents/simuladoSAEP/ClinicaOdonto/ClinicaOdonto/ClinicaOdonto/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Aluno.senai/Documents/simuladoSAEP/ClinicaOdonto/ClinicaOdonto/ClinicaOdonto/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Aluno.senai/Documents/simuladoSAEP/ClinicaOdonto/ClinicaOdonto/ClinicaOdonto/Views/Usuario/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXN1YXJpb1xDcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Aluno.senai/Documents/simuladoSAEP/ClinicaOdonto/ClinicaOdonto/ClinicaOdonto/Views/Usuario/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXN1YXJpb1xEZWxldGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Aluno.senai/Documents/simuladoSAEP/ClinicaOdonto/ClinicaOdonto/ClinicaOdonto/Views/Usuario/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXN1YXJpb1xEZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Aluno.senai/Documents/simuladoSAEP/ClinicaOdonto/ClinicaOdonto/ClinicaOdonto/Views/Usuario/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXN1YXJpb1xFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Aluno.senai/Documents/simuladoSAEP/ClinicaOdonto/ClinicaOdonto/ClinicaOdonto/Views/Usuario/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXN1YXJpb1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Aluno.senai/Documents/simuladoSAEP/ClinicaOdonto/ClinicaOdonto/ClinicaOdonto/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Aluno.senai/Documents/simuladoSAEP/ClinicaOdonto/ClinicaOdonto/ClinicaOdonto/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Aluno.senai/Documents/simuladoSAEP/ClinicaOdonto/ClinicaOdonto/ClinicaOdonto/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-fe896lrjzd
